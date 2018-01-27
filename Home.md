@@ -5,5 +5,5 @@ For details of the SIGVerse please refer to following website.
 http://www.sigverse.org
 
 ### Pages
-- [Setting Files](SettngFiles)
+- [Setting Files](SettingFiles)
 - [ROS Topics](RosTopics)
