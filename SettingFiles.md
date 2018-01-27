@@ -9,9 +9,6 @@ A list of the settings file and log file configuration is as follows:
 ## SIGVerse.log
 
 SIGverse.log is a common log file of SIGVerse.  
-For details of the SIGVerse please refer to following website.  
-http://www.sigverse.org
-
 This log is output while a competition program is running.
 
 ## SIGVerseConfig.json
