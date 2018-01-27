@@ -12,13 +12,13 @@ Operate the HSR by subscribing and publishing ROS topics in the table below.
 | 4  | /hsrb/gripper_trajec<br>tory_controller/comm<br>and | ROS-> | trajectory_msgs/<br>JointTrajectory | To move Gripper <br>(hand_l_proximal_joint, hand_r_proximal_joint) |
 | 5  | /hsrb/joint_states | SIGVerse-> | sensor_msgs/<br>JointState | State of joints |
 | 6  | /hsrb/base_scan | SIGVerse-> | sensor_msgs/<br>LaserScan | Value of Laser range sensor |
-| 7  | /hsrb/head_rgbd_sens<br>or/rgb/image_raw | SIGVerse-> | sensor_msgs/Image | Image of Xtion rgb camera |
+| 7  | /hsrb/head_rgbd_sens<br>or/rgb/image_raw | SIGVerse-> | sensor_msgs/<br>Image | Image of Xtion rgb camera |
 | 8  | /hsrb/head_rgbd_sens<br>or/rgb/camera_info | SIGVerse-> | sensor_msgs/<br>CameraInfo | CameraInfo of Xtion rgb camera |
-| 9  | /hsrb/head_rgbd_sens<br>or/depth/image_raw | SIGVerse-> | sensor_msgs/Image | Image of Xtion depth camera |
+| 9  | /hsrb/head_rgbd_sens<br>or/depth/image_raw | SIGVerse-> | sensor_msgs/<br>Image | Image of Xtion depth camera |
 | 10 | /hsrb/head_rgbd_sens<br>or/depth/camera_info | SIGVerse-> | sensor_msgs/<br>CameraInfo | CameraInfo of Xtion depth camera |
-| 11 | /hsrb/head_center_ca<br>mera/image_raw | SIGVerse-> | sensor_msgs/Image | Image of the head camera |
+| 11 | /hsrb/head_center_ca<br>mera/image_raw | SIGVerse-> | sensor_msgs/<br>Image | Image of the head camera |
 | 12 | /hsrb/head_center_ca<br>mera/camera_info | SIGVerse-> | sensor_msgs/<br>CameraInfo | CameraInfo of the head camera |
-| 13 | /hsrb/hand_camera/im<br>age_raw | SIGVerse-> | sensor_msgs/Image | Image of the hand camera |
+| 13 | /hsrb/hand_camera/im<br>age_raw | SIGVerse-> | sensor_msgs/<br>Image | Image of the hand camera |
 | 14 | /hsrb/hand_camera/ca<br>mera_info | SIGVerse-> | sensor_msgs/<br>CameraInfo | CameraInfo of the hand camera |
 
 **Note:** SIGVerse->: SIGVerse to User's ROS Node, ROS->: User's ROS Node to SIGVerse
