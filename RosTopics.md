@@ -1,9 +1,9 @@
 # ROS Topics
 
-An operated robot is Toyota HSR.
-http://www.toyota-global.com/innovation/partner_robot/family_2.html
-https://github.com/ToyotaResearchInstitute/hsr_description
-https://github.com/ToyotaResearchInstitute/hsr_meshes
+An operated robot is Toyota HSR.  
+http://www.toyota-global.com/innovation/partner_robot/family_2.html  
+https://github.com/ToyotaResearchInstitute/hsr_description  
+https://github.com/ToyotaResearchInstitute/hsr_meshes  
 
 ## Operate HSR
 
