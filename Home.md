@@ -1,6 +1,6 @@
 Welcome to the common-unity wiki! :bowtie:
 
-![home](wiki/images/home.png)
+![home](wiki/images/home.jpg)
 
 This Unity project is based on SIGVerse.  
 For details of the SIGVerse please refer to following website.  
