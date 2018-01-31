@@ -11,21 +11,21 @@ Operate the HSR by subscribing and publishing ROS topics in the table below.
 
 | No | Topic Name | Direction | Message Type | Description |
 |:--:| ------------------- |:------:| --------------- | -------|
-| 1  | /hsrb/opt_command_ve<br>locity | ROS-> | geometry_msgs/<br>Twist | To move Base (base_footprint) of Robot |
-| 2  | /hsrb/head_trajector<br>y_controller/command | ROS-> | trajectory_msgs/<br>JointTrajectory | To move Head <br>(head_pan_joint, head_tilt_joint) |
-| 3  | /hsrb/arm_trajectory<br>_controller/command | ROS-> | trajectory_msgs/<br>JointTrajectory | To move Arm <br>(arm_lift_joint, arm_flex_joint, arm_roll_joint,<br> wrist_flex_joint, wrist_roll_joint) |
-| 4  | /hsrb/gripper_trajec<br>tory_controller/comm<br>and | ROS-> | trajectory_msgs/<br>JointTrajectory | To move Gripper <br>(hand_l_proximal_joint, hand_r_proximal_joint) |
-| 5  | /hsrb/joint_states | SIGVerse-> | sensor_msgs/<br>JointState | State of joints |
-| 6  | /hsrb/base_scan | SIGVerse-> | sensor_msgs/<br>LaserScan | Value of Laser range sensor |
-| 7  | /hsrb/head_rgbd_sens<br>or/rgb/image_raw | SIGVerse-> | sensor_msgs/<br>Image | Image of Xtion rgb camera |
-| 8  | /hsrb/head_rgbd_sens<br>or/rgb/camera_info | SIGVerse-> | sensor_msgs/<br>CameraInfo | CameraInfo of Xtion rgb camera |
-| 9  | /hsrb/head_rgbd_sens<br>or/depth/image_raw | SIGVerse-> | sensor_msgs/<br>Image | Image of Xtion depth camera |
-| 10 | /hsrb/head_rgbd_sens<br>or/depth/camera_info | SIGVerse-> | sensor_msgs/<br>CameraInfo | CameraInfo of Xtion depth camera |
-| 11 | /hsrb/head_center_ca<br>mera/image_raw | SIGVerse-> | sensor_msgs/<br>Image | Image of the head camera |
-| 12 | /hsrb/head_center_ca<br>mera/camera_info | SIGVerse-> | sensor_msgs/<br>CameraInfo | CameraInfo of the head camera |
-| 13 | /hsrb/hand_camera/im<br>age_raw | SIGVerse-> | sensor_msgs/<br>Image | Image of the hand camera |
-| 14 | /hsrb/hand_camera/ca<br>mera_info | SIGVerse-> | sensor_msgs/<br>CameraInfo | CameraInfo of the hand camera |
+| 1  | /hsrb/opt_command_ve<br>locity | ROS ⇒ | geometry_msgs/<br>Twist | To move Base (base_footprint) of Robot |
+| 2  | /hsrb/head_trajector<br>y_controller/command | ROS ⇒ | trajectory_msgs/<br>JointTrajectory | To move Head <br>(head_pan_joint, head_tilt_joint) |
+| 3  | /hsrb/arm_trajectory<br>_controller/command | ROS ⇒ | trajectory_msgs/<br>JointTrajectory | To move Arm <br>(arm_lift_joint, arm_flex_joint, arm_roll_joint,<br> wrist_flex_joint, wrist_roll_joint) |
+| 4  | /hsrb/gripper_trajec<br>tory_controller/comm<br>and | ROS ⇒ | trajectory_msgs/<br>JointTrajectory | To move Gripper <br>(hand_l_proximal_joint, hand_r_proximal_joint) |
+| 5  | /hsrb/joint_states | SIGVerse ⇒ | sensor_msgs/<br>JointState | State of joints |
+| 6  | /hsrb/base_scan | SIGVerse ⇒ | sensor_msgs/<br>LaserScan | Value of Laser range sensor |
+| 7  | /hsrb/head_rgbd_sens<br>or/rgb/image_raw | SIGVerse ⇒ | sensor_msgs/<br>Image | Image of Xtion rgb camera |
+| 8  | /hsrb/head_rgbd_sens<br>or/rgb/camera_info | SIGVerse ⇒ | sensor_msgs/<br>CameraInfo | CameraInfo of Xtion rgb camera |
+| 9  | /hsrb/head_rgbd_sens<br>or/depth/image_raw | SIGVerse ⇒ | sensor_msgs/<br>Image | Image of Xtion depth camera |
+| 10 | /hsrb/head_rgbd_sens<br>or/depth/camera_info | SIGVerse ⇒ | sensor_msgs/<br>CameraInfo | CameraInfo of Xtion depth camera |
+| 11 | /hsrb/head_center_ca<br>mera/image_raw | SIGVerse ⇒ | sensor_msgs/<br>Image | Image of the head camera |
+| 12 | /hsrb/head_center_ca<br>mera/camera_info | SIGVerse ⇒ | sensor_msgs/<br>CameraInfo | CameraInfo of the head camera |
+| 13 | /hsrb/hand_camera/im<br>age_raw | SIGVerse ⇒ | sensor_msgs/<br>Image | Image of the hand camera |
+| 14 | /hsrb/hand_camera/ca<br>mera_info | SIGVerse ⇒ | sensor_msgs/<br>CameraInfo | CameraInfo of the hand camera |
 
-**Note:** SIGVerse->: SIGVerse to User's ROS Node, ROS->: User's ROS Node to SIGVerse
+**Note:** SIGVerse ⇒: SIGVerse to User's ROS Node, ROS ⇒: User's ROS Node to SIGVerse
 
 Furthermore, the TF information of robots is distributed at a regular interval.
