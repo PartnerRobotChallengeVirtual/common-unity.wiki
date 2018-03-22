@@ -25,6 +25,10 @@ Operate the HSR by subscribing and publishing ROS topics in the table below.
 | 12 | /hsrb/head_center_ca<br>mera/camera_info | SIGVerse ⇒ | sensor_msgs/<br>CameraInfo | CameraInfo of the head camera |
 | 13 | /hsrb/hand_camera/im<br>age_raw | SIGVerse ⇒ | sensor_msgs/<br>Image | Image of the hand camera |
 | 14 | /hsrb/hand_camera/ca<br>mera_info | SIGVerse ⇒ | sensor_msgs/<br>CameraInfo | CameraInfo of the hand camera |
+| 15 | /hsrb/head_l_stereo_ca<br>mera/image_rect_color | SIGVerse ⇒ | sensor_msgs/<br>Image | Image of the left stereo camera |
+| 16 | /hsrb/head_l_stereo_ca<br>mera/camera_info | SIGVerse ⇒ | sensor_msgs/<br>CameraInfo | CameraInfo of the left stereo camera |
+| 17 | /hsrb/head_r_stereo_ca<br>mera/image_rect_color | SIGVerse ⇒ | sensor_msgs/<br>Image | Image of the right stereo camera |
+| 18 | /hsrb/head_r_stereo_ca<br>mera/camera_info | SIGVerse ⇒ | sensor_msgs/<br>CameraInfo | CameraInfo of the right stereo camera |
 
 **Note:** SIGVerse ⇒: SIGVerse to User's ROS Node, ROS ⇒: User's ROS Node to SIGVerse
 
